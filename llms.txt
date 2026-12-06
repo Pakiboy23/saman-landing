@@ -1,8 +1,8 @@
 # Samaan Pantry
 
-> Samaan Pantry is a recipe capture app for desi kitchens. Hit record while someone talks you through a dish, for up to ten minutes, and keep it as a recipe in the words they said. Andaza stays andaza.
+> Samaan Pantry is a recipe capture app for desi kitchens. Hit record while someone talks you through a dish, even a long recording, and keep it as a recipe in the words they said. Andaza stays andaza.
 
-Updated: 2026-11-21 (app version 1.7)
+Updated: 2026-12-05 (app version 1.8.1)
 
 ## Product
 
@@ -14,7 +14,7 @@ Updated: 2026-11-21 (app version 1.7)
 
 ## What it does
 
-- Record a recipe: hit record while someone explains a dish, for up to 10 minutes, or choose a voice note or audio file. Recordings are turned into text on the company's server by ElevenLabs.
+- Record a recipe: hit record while someone explains a dish, even for a long recording, or choose a voice note or audio file. Recordings are turned into text on the company's server by ElevenLabs.
 - Recordings and typed text can mix Urdu, Hindi, Punjabi, and English. The transcript is kept with the recipe.
 - Links: paste a YouTube video, a recipe site, or an Instagram caption. Or type the recipe the way they say it.
 - Andaza stays andaza. Approximate amounts are left as said instead of guessing a number nobody said.
